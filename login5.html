@@ -1,0 +1,103 @@
+
+ <html>
+<head>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<style>
+    #overlayContainer {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 50%;
+      height: 100%;
+	  left:8%;
+	  
+      
+    }
+
+    #contentContainer {
+      
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #content {
+      width: 176px;
+      height: 161px;
+      background: #000000;
+      border-radius: 25px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-size: 24px;
+    }
+	
+	.centered-image {
+  width: 50%; 
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+	
+  </style>
+</head>
+<body>
+<div style="width: 375px; height: 812px; position: relative; background: white">
+  <img style="width: 375px; height: 812px; left: 0px; top: 0px; position: absolute" src="df60b1ce-50a0-40fb-9d88-ad786f7880dc.jpg" />
+  <div style="width: 343px; height: 60px; left: 16px; top: 526px; position: absolute; background: #FDFEFF; border-radius: 10px; border: 2px #2C7187 solid"><input type="text" style="width: 100%; height: 100%; border: none; outline: none; background: transparent; padding: 0 10px; font-size: 14px; font-family: Inter; font-weight: 400; color: #2C7187;" placeholder="Enter your national ID" />
+    </div>
+    
+
+  <div style="width: 80px; height: 20px; left: 36px; top: 518px; position: absolute; background: #FDFEFF"></div>
+  <div style="width: 343px; height: 60px; left: 16px; top: 621px; position: absolute; background: #FDFEFF; border-radius: 10px; border: 2px #2C7187 solid"><input type="password" style="width: 100%; height: 100%; border: none; outline: none; background: transparent; padding: 0 10px; font-size: 14px; font-family: Inter; font-weight: 400; color: #2C7187;" placeholder="Enter your password" />
+    </div>
+  <div style="width: 72px; height: 20px; left: 37px; top: 611px; position: absolute; background: white"></div>
+  <div style="width: 85px; height: 18px; left: 30px; top: 611px; position: absolute; text-align: center; color: #2C7187; font-size: 14px; font-family: Inter; font-weight: 400; word-wrap: break-word">password</div>
+  <div style="width: 79px; height: 17px; left: 36px; top: 518px; position: absolute; text-align: center; color: #2C7187; font-size: 14px; font-family: Inter; font-weight: 400; word-wrap: break-word">National ID</div>
+  <div style="width: 101px; height: 39px; left: 137px; top: 703px; position: absolute; background: #61A5BB; border-radius: 10px; border: 2px #2C7187 solid">
+    <a href="map2.html" style="display: block; width: 100%; height: 100%; text-decoration: none; color: #FFFDFD; font-size: 15px; font-family: Inter; font-weight: 400; text-align: center; line-height: 39px;">Log in</a>
+  </div>
+  <div style="width: 34px; height: 34px; left: 246px; top: 703px; position: absolute; background: #3AE2ED; border-radius: 9999px"></div>
+  <div style="width: 250px; height: 44px; left: 73px; top: 762px; position: absolute; text-align: middle">
+    <span style="color: #04172D; font-size: 16px; font-family: Inter; font-weight: 400; word-wrap: break-word">Don't have an account? </span>
+<a href="rejist.html" style="text-decoration: underline; color: #3AE2ED; font-size: 16px; font-family: Inter; font-weight: 400;">Sign up</a>
+    </div>
+  
+<img onclick="loadContent()" style="width: 25px; height: 29px; left: 249px; top: 705px; position: absolute; border-radius: 15px; cursor: pointer;" src="fz.jpg" />
+  <div id="overlayContainer">
+    <div id="contentContainer">
+      <div id="content">
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function loadContent() {
+    var overlayContainer = document.getElementById('overlayContainer');
+    var content = document.getElementById('content');
+	
+
+    overlayContainer.style.display = 'flex';
+	
+
+    setTimeout(function() {
+      content.innerHTML = '<img class="centered-image" src="nf.jpg" />';
+      setTimeout(function() {
+        content.innerHTML = '<img class="centered-image" src="nwr.jpg" />';
+        setTimeout(function() {
+          window.location.href = 'map2.html';
+        }, 700);
+      }, 1500);
+    }, 0);
+  }
+</script>
+
+
+  </body>
+  </html>
